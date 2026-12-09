@@ -1,0 +1,290 @@
+Experiment 9 – Fork and Pull Request Workflow
+Question: Demonstrate how to work collaboratively in Git/GitHub on a project using the fork-and-pull request workflow.
+
+Steps:
+1. Open GitHub and log in.
+2. Search for any public Python repository.
+3. Open the repository.
+4. Click Fork at the top-right corner.
+5. Click Create fork.
+6. Open your forked repository.
+7. Click Code → HTTPS → Copy.
+8. Open VS Code.
+9. Press Ctrl + Shift + P.
+10. Select Git: Clone.
+11. Paste the copied URL.
+12. Select Desktop and open the cloned folder.
+13. Click the branch name at the bottom-left.
+14. Select Create new branch.
+15. Enter feature.
+16. Open README.md and add some text.
+17. Save the file.
+18. Open Source Control.
+19. Click + to stage the changes.
+20. Enter commit message Added new feature.
+21. Click Commit.
+22. Click Publish Branch.
+23. Open GitHub and your forked repository.
+24. Click Contribute → Open pull request.
+25. Click Create pull request.
+Result: Pull Request created successfully.
+
+
+
+
+
+
+Experiment 10 – Git Branching and Merge Conflict Resolution
+Question: Demonstrate how to work with Git branches and resolve merge conflicts when collaborating with others.
+
+Steps:
+1. Open GitHub and select a public repository.
+2. Click Code → HTTPS → Copy.
+3. Open VS Code.
+4. Press Ctrl + Shift + P.
+5. Select Git: Clone.
+6. Paste the URL and open the cloned folder.
+7. Click the branch name at the bottom-left.
+8. Select Create new branch.
+9. Enter feature.
+10. Open README.md.
+11. Add Feature branch content.
+12. Save the file.
+13. Open Source Control.
+14. Stage the changes using +.
+15. Enter commit message Feature changes.
+16. Click Commit.
+17. Click Publish Branch.
+18. Open GitHub and switch to the main branch.
+19. Edit the same line in README.md.
+20. Click Commit changes.
+21. Return to VS Code.
+22. Switch to the main branch.
+23. Open Source Control and select Pull.
+24. Switch back to the feature branch.
+25. Select Merge Branch from the branch menu.
+26. Select main.
+27. Open the conflicting file.
+28. Select Accept Both Changes.
+29. Save the file.
+30. Stage the changes.
+31. Enter Resolved merge conflict.
+32. Click Commit.
+33. Click Push.
+Result: Merge conflict resolved successfully.
+
+
+
+
+
+
+
+Experiment 15 – Create a GitHub Repository and Implement Version Control
+Question: Create a GitHub Repository and Implement Version Control.
+
+Steps:
+1. Open GitHub.
+2. Click + → New repository.
+3. Enter Team_Project.
+4. Select Public.
+5. Tick Add a README file.
+6. Click Create repository.
+7. Click Code → HTTPS → Copy.
+8. Open VS Code.
+9. Press Ctrl + Shift + P.
+10. Select Git: Clone.
+11. Paste URL and open the folder.
+12. Click the branch name at the bottom-left.
+13. Select Create new branch.
+14. Enter module1.
+15. Create module1.txt.
+16. Add Module 1 development.
+17. Save the file.
+18. Open Source Control.
+19. Stage the file.
+20. Enter Added module1.
+21. Click Commit → Publish Branch.
+22. Switch to main.
+23. Create another branch named module2.
+24. Create module2.txt.
+25. Add Module 2 development.
+26. Save the file.
+27. Stage and commit with message Added module2.
+28. Click Publish Branch.
+29. Open GitHub.
+30. Create a Pull Request for module1 and merge it.
+31. Repeat for module2.
+32. Update the README with project details.
+Result: Repository created with multiple branches and merged changes.
+
+
+
+
+
+Experiment 20 – Create a New GitHub Repository and Push Changes
+Question: Create a new GitHub repository for a personal project. Initialize the repository with a README.md file. Then, clone the repository to your local machine, make some changes to the README.md and push the changes back to GitHub.
+
+Steps:
+1. Open GitHub.
+2. Click + → New repository.
+3. Enter My_Project.
+4. Select Public.
+5. Tick Add a README file.
+6. Click Create repository.
+7. Click Code → HTTPS → Copy.
+8. Open VS Code.
+9. Press Ctrl + Shift + P.
+10. Select Git: Clone.
+11. Paste URL and open the folder.
+12. Open README.md.
+13. Add My Personal Project.
+14. Save the file.
+15. Open Source Control.
+16. Click + to stage changes.
+17. Enter Updated README.
+18. Click Commit.
+19. Click Sync Changes.
+20. Open GitHub and verify the changes.
+Result: README updated and pushed successfully.
+
+
+
+
+
+
+Experiment 21 – Clone an Existing GitHub Repository and Make a Small Change
+Question: Clone an existing GitHub repository to your local machine and make a small change in one of the files.
+
+Steps:
+1. Open GitHub.
+2. Search for any public repository.
+3. Open the repository.
+4. Click Code → HTTPS → Copy.
+5. Open VS Code.
+6. Press Ctrl + Shift + P.
+7. Select Git: Clone.
+8. Paste the URL.
+9. Select Desktop.
+10. Open the cloned folder.
+11. Open README.md.
+12. Add Modified by a student.
+13. Save the file.
+Result: Repository cloned and file modified successfully.
+
+
+
+
+
+Experiment 22 – Commit Changes Locally and Push to GitHub
+Question: After modifying a file in a cloned repository, commit the changes locally and push them to GitHub.
+
+Steps:
+1. Open the previously cloned repository in VS Code.
+2. Open README.md.
+3. Add Changes updated successfully.
+4. Save the file.
+5. Open Source Control.
+6. Click + to stage the changes.
+7. Enter commit message Updated README.
+8. Click Commit.
+9. Click Sync Changes.
+10. Open GitHub.
+11. Refresh the repository.
+12. Verify the updated file.
+Result: Changes committed and pushed successfully.
+
+
+
+
+
+
+Experiment 23 – Pull Latest Changes from GitHub
+Question: You cloned a repository earlier, and now another collaborator has made changes to it. You need to pull the latest changes from GitHub to keep your local copy up to date.
+
+Steps:
+1. Open GitHub.
+2. Open your repository.
+3. Ask a collaborator to edit README.md.
+4. The collaborator commits and pushes the changes.
+5. Open your cloned repository in VS Code.
+6. Open Source Control.
+7. Click the ... menu.
+8. Select Pull.
+9. Wait for the changes to download.
+10. Open README.md.
+11. Verify the collaborator's changes.
+Result: Latest changes pulled successfully.
+
+
+
+
+
+Experiment 24 – Create a Feature Branch and Implement Login Function
+Question: In your GitHub repository, create a new branch called feature-login. Implement a simple login function in a login.py file. After completing the function, create a pull request to merge feature-login into the main branch.
+
+Steps:
+1. Open GitHub.
+2. Open your repository.
+3. Click Code → HTTPS → Copy.
+4. Open VS Code.
+5. Press Ctrl + Shift + P.
+6. Select Git: Clone.
+7. Paste URL and open the folder.
+8. Click the branch name at the bottom-left.
+9. Select Create new branch.
+10. Enter feature-login.
+11. Create a file named login.py.
+12. Enter:
+def login(username, password):    if username == "admin" and password == "1234":        print("Login Successful")    else:        print("Login Failed")login("admin", "1234")
+
+
+
+13. Save the file.
+14. Open Source Control.
+15. Stage the file.
+16. Enter Added login function.
+17. Click Commit.
+18. Click Publish Branch.
+19. Open GitHub.
+20. Click Compare & pull request.
+21. Select base main and compare feature-login.
+22. Click Create pull request.
+23. Click Merge pull request.
+24. Confirm the merge.
+Result: Login function created and merged successfully.
+
+
+
+
+Experiment 25 – Fork, Clone and Submit Pull Request
+Question: You and your team are working on a project. One team member adds a new feature to the project. You need to fetch the latest changes, create a new branch, and implement your feature without affecting the existing code.
+
+Steps:
+1. Open GitHub.
+2. Search for any public repository.
+3. Open the repository.
+4. Click Fork at the top-right.
+5. Click Create fork.
+6. Open your forked repository.
+7. Click Code → HTTPS → Copy.
+8. Open VS Code.
+9. Press Ctrl + Shift + P.
+10. Select Git: Clone.
+11. Paste URL and open the folder.
+12. Click the branch name at the bottom-left.
+13. Select Create new branch.
+14. Enter new-feature.
+15. Create a file named feature.txt.
+16. Add New feature implemented successfully.
+17. Save the file.
+18. Open Source Control.
+19. Stage the file.
+20. Enter Added new feature.
+21. Click Commit.
+22. Click Publish Branch.
+23. Open your forked repository on GitHub.
+24. Click Contribute → Open pull request.
+25. Select the original repository as the base repository.
+26. Select your fork's new-feature branch.
+27. Click Create pull request.
+Result: Pull Request submitted to the original repository.
